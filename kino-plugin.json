@@ -1,0 +1,34 @@
+{
+  "id": "doomsday-theme",
+  "name": "Avengers: Doomsday",
+  "version": "1.0.0",
+  "apiVersion": 18,
+  "entry": "plugin.js",
+  "description": "Tema inspirado en Avengers: Doomsday: negro, verde brillante y metal cromado, con un logo de Kino que imita su tipografía.",
+  "author": "Comunidad Kino",
+  "hosts": [],
+  "capabilities": ["screen"],
+  "categories": ["themes"],
+  "color": "#3DDC4B",
+  "icon": "icon.png",
+  "screen": {
+    "label": "Doomsday",
+    "labelEn": "Doomsday",
+    "icon": "star",
+    "menuOpens": "screen"
+  },
+  "appThemes": [
+    {
+      "id": "avengers-doomsday",
+      "name": {"es":"Avengers: Doomsday","en":"Avengers: Doomsday"},
+      "experience": "full",
+      "colors": {"accent":"#3DDC4B","onAccent":"#04100A","background":"#070B0A","surface":"#0F1714","surfaceHigh":"#18231F","railPanel":"#0B1210","textPrimary":"#E8ECEF","textSecondary":"#9FAAB3","focus":"#D5DAE0","onFocus":"#070B0A","border":"#2C7A3A"},
+      "background": {"type":"gradient","colors":["#070B0A","#0B1A12"],"angle":180},
+      "shape": {"cardRadius":2,"channelRadius":2,"buttonRadius":2,"chipRadius":2,"dialogRadius":2,"inputRadius":2,"cardBorder":1,"dialogBorder":1,"headerBorder":1},
+      "typography": {"scale":1.05},
+      "player": {"buttonShape":"square"},
+      "adjustable": {"colors.accent":{"swatches":["#3DDC4B","#C9CED6","#E50914"]},"background":true},
+      "logo": {"wordmark":{"size":[133,62],"paths":[{"d":"M0 11 H10 V26 L22 11 H34 L17 31 L34 51 H22 L10 36 V51 H0 Z M42 16 L47 11 H52 V51 H42 Z M60 11 H72 L82 33 V11 H92 V51 H80 L70 29 V51 H60 Z M108 11 H124 L132 19 V43 L124 51 H108 L100 43 V19 Z M110 23 V39 H122 V23 Z","fill":"#C9CED6"},{"d":"M0 0 H132 V2 H0 Z M0 60 H132 V62 H0 Z","fill":"#3DDC4B"},{"d":"M0 11 H10 V14 H0 Z M22 11 H34 L31 14 H22 Z M47 11 H52 V14 H45 Z M60 11 H72 V14 H60 Z M82 11 H92 V14 H82 Z M108 11 H124 L127 14 H105 Z","fill":"#F2F5F8"}]},"mark":{"size":[100,100],"paths":[{"d":"M50 3 L59 4 L68 7 L76 11 L83 17 L89 24 L93 32 L96 41 L97 50 L96 59 L93 68 L89 76 L83 83 L76 89 L68 93 L59 96 L50 97 L41 96 L32 93 L24 89 L17 83 L11 76 L7 68 L4 59 L3 50 L4 41 L7 32 L11 24 L17 17 L24 11 L32 7 L41 4 Z M42 10 L34 12 L27 16 L21 21 L16 27 L12 34 L10 42 L9 50 L10 58 L12 66 L16 73 L21 79 L27 84 L34 88 L42 90 L50 91 L58 90 L66 88 L73 84 L79 79 L84 73 L88 66 L90 58 L91 50 L90 42 L88 34 L84 27 L79 21 L73 16 L66 12 L58 10 L50 9 Z","fill":"#C9CED6"},{"d":"M33 30 H43 V45 L55 30 H67 L50 50 L67 70 H55 L43 55 V70 H33 Z","fill":"#3DDC4B"},{"d":"M46 2 H54 L50 9 Z M50 91 L54 98 H46 Z","fill":"#3DDC4B"}]}}
+    }
+  ]
+}
