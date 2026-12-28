@@ -1,7 +1,7 @@
 {
   "id": "avengers-doomsday-theme",
   "name": "Avengers: Doomsday",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "apiVersion": 18,
   "entry": "plugin.js",
   "description": "Tema para Kino inspirado en Avengers: Doomsday, con logo KINO verde esmeralda oscuro.",
@@ -10,9 +10,6 @@
     "themes"
   ],
   "icon": "icon.png",
-  "capabilities": [
-    "screen"
-  ],
   "appThemes": [
     {
       "id": "avengers-doomsday",
