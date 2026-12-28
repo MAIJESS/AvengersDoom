@@ -1,111 +1,389 @@
 {
-  "id": "avengers-doomsday-theme",
-  "name": "Avengers: Doomsday",
-  "version": "2.0.1",
+  "id": "doom-avengers-theme",
+  "name": "DOOM",
+  "version": "1.0.0",
   "apiVersion": 18,
   "entry": "plugin.js",
-  "description": "Tema para Kino inspirado en Avengers: Doomsday, con logo KINO verde esmeralda oscuro.",
+  "description": "Tres variantes inspiradas en Avengers: Doomsday (2026). La armadura, Latveria y el Doom Supremo. Victor Von Doom gobierna.",
   "hosts": [],
-  "categories": [
-    "themes"
-  ],
+  "categories": ["themes"],
   "icon": "icon.png",
   "appThemes": [
     {
-      "id": "avengers-doomsday",
-      "name": {
-        "es": "Doomsday",
-        "en": "Doomsday"
-      },
+      "id": "doom-armor",
+      "name": { "es": "DOOM — Armadura", "en": "DOOM — Armor" },
+      "experience": "full",
       "colors": {
-        "accent": "#19E68C",
-        "onAccent": "#02120B",
-        "background": "#04120C",
-        "surface": "#0A1F16",
-        "surfaceHigh": "#123325",
-        "textPrimary": "#E8F2EC",
-        "textSecondary": "#A9C4B4",
-        "focus": "#19E68C",
-        "onFocus": "#02120B",
-        "outline": "#1E4D38",
-        "railPanel": "#061A11",
-        "border": "#0A7A55"
+        "accent":            "#00C853",
+        "onAccent":          "#000000",
+        "background":        "#050C05",
+        "surface":           "#0A150A",
+        "surfaceHigh":       "#122012",
+        "railPanel":         "#081008",
+        "textPrimary":       "#D4E8D4",
+        "textSecondary":     "#6B9E6B",
+        "focus":             "#00C853",
+        "onFocus":           "#000000",
+        "outline":           "#1A3A1A",
+        "border":            "#1E5C1E",
+        "placeholderTop":    "#0D200D",
+        "placeholderBottom": "#050C05",
+        "success":           "#00E676",
+        "warning":           "#FFD600",
+        "error":             "#FF1744",
+        "favorite":          "#00C853",
+        "scrim":             "#050C05"
       },
       "background": {
         "type": "gradient",
-        "colors": [
-          "#020A06",
-          "#06231A"
-        ],
-        "angle": 180
+        "colors": ["#050C05", "#071407", "#030803"],
+        "angle": 170
       },
       "shape": {
-        "cardRadius": 14,
-        "channelRadius": 14,
-        "buttonRadius": 24,
-        "chipRadius": 20,
-        "dialogRadius": 20,
-        "inputRadius": 12,
-        "cardBorder": 1,
-        "headerBorder": 1
+        "cardRadius":    4,
+        "channelRadius": 4,
+        "buttonRadius":  6,
+        "chipRadius":    4,
+        "dialogRadius":  6,
+        "inputRadius":   4,
+        "dialogBorder":  1,
+        "menuBorder":    1,
+        "headerBorder":  1,
+        "cardBorder":    1,
+        "panelBorder":   1
+      },
+      "typography": {
+        "scale":      1.0,
+        "titleScale": 1.05,
+        "bodyScale":  1.0
+      },
+      "elevation": {
+        "cardShadow":   0.8,
+        "dialogShadow": 0.9,
+        "heroScrim":    0.7
+      },
+      "motion": {
+        "focusZoom":   1.04,
+        "crossfadeMs": 250,
+        "heroDrift":   "off"
+      },
+      "player": {
+        "buttonScale":     1.0,
+        "playButtonScale": 1.1,
+        "seekBarScale":    1.2,
+        "labelScale":      1.0,
+        "buttonShape":     "square"
+      },
+      "tv": {
+        "shape": {
+          "cardRadius":    2,
+          "buttonRadius":  4,
+          "dialogRadius":  4
+        },
+        "motion": {
+          "focusZoom": 1.05
+        }
       },
       "logo": {
         "wordmark": {
-          "size": [
-            247,
-            78
-          ],
+          "size": [220, 50],
           "paths": [
             {
-              "d": "M217 58 Q136 78 60 66 Q110 72 26 62 Q90 60 40 50 Q120 54 187 50 Z",
-              "fill": "#065F43"
+              "d": "M30 4 C20 4 12 9 9 16 L2 46 L13 46 L16 36 L34 36 L34 46 L45 46 L45 16 C45 9 40 4 30 4 Z M16 28 L21 14 L30 14 L34 14 L34 28 Z",
+              "fill": "#5A6E5A"
             },
             {
-              "d": "M197 60 Q124 72 84 64 Q130 68 58 60 Q120 58 76 52 Q140 55 167 53 Z",
-              "fill": "#17D67F"
+              "d": "M55 8 L71 8 L62 27 L78 27 L60 46 L44 46 L55 27 L39 27 Z M86 8 L98 8 L98 46 L86 46 Z M108 8 L120 8 L140 32 L140 8 L152 8 L152 46 L140 46 L120 22 L120 46 L108 46 Z M176 6 C192 6 204 16 204 27 C204 38 192 48 176 48 C160 48 148 38 148 27 C148 16 160 6 176 6 Z M176 16 C166 16 159 21 159 27 C159 33 166 38 176 38 C186 38 193 33 193 27 C193 21 186 16 176 16 Z",
+              "fill": "#5A6E5A"
             },
             {
-              "d": "M205.7 6.0 L194.5 8.3 L186.1 12.2 L178.9 18.4 L174.0 26.0 L171.8 34.7 L172.5 43.5 L176.2 49.7 L184.1 55.2 L190.8 57.3 L198.5 58.3 L208.5 57.9 L216.9 56.1 L229.7 49.5 L235.1 44.0 L238.8 38.0 L240.9 30.4 L241.0 23.4 L239.1 18.0 L235.5 13.3 L230.2 9.6 L223.7 7.1 L216.2 5.9 Z M221.3 28.3 L220.5 33.6 L218.2 38.5 L215.2 42.2 L211.1 44.9 L205.4 46.4 L199.1 46.3 L195.3 44.7 L192.4 41.4 L191.4 34.9 L193.2 27.8 L197.5 22.0 L202.5 18.8 L209.7 17.5 L216.3 18.7 L220.0 22.0 Z M127.4 27.1 L140.5 57.4 L160.6 57.4 L173.5 6.6 L155.3 6.6 L147.7 36.9 L134.6 6.6 L114.5 6.6 L101.6 57.4 L119.8 57.4 Z M31.8 38.7 L51.5 57.4 L90.3 57.4 L103.2 6.6 L60.0 6.6 L36.0 22.2 L40.0 6.6 L20.9 6.6 L8.0 57.4 L27.0 57.4 Z M84.1 6.9 L71.9 54.9 L46.3 31.5 Z",
-              "fill": "#E3EEE6"
-            },
-            {
-              "d": "M79.9 8.0 L60.4 8.0 L44.5 18.4 L64.9 17.8 Z M38.2 8.0 L22.0 8.0 L19.2 19.1 L35.5 18.6 Z M85.3 8.0 L83.0 17.2 L99.2 16.7 L101.4 8.0 Z M171.7 8.0 L156.4 8.0 L154.6 15.1 L170.0 14.6 Z M133.7 8.0 L115.6 8.0 L113.5 16.3 L137.0 15.6 Z M204.4 7.5 L193.7 10.0 L185.8 14.1 L232.5 12.7 L226.6 9.5 L219.9 7.7 L212.1 7.1 Z",
-              "fill": "#8FFFC9"
-            },
-            {
-              "d": "M44.0 31.3 L64.9 17.8 L44.5 18.4 L33.8 25.3 L35.5 18.6 L19.2 19.1 L15.6 33.2 L45.1 32.3 Z M79.4 31.3 L95.6 30.8 L99.2 16.7 L83.0 17.2 Z M130.1 29.8 L142.9 29.4 L137.0 15.6 L113.5 16.3 L109.9 30.4 L125.3 29.9 L127.1 22.8 Z M170.0 14.6 L154.6 15.1 L151.0 29.2 L166.4 28.7 Z M184.9 14.8 L178.7 20.9 L174.6 28.5 L191.6 28.0 L194.7 22.9 L198.6 19.4 L203.2 17.1 L208.3 16.1 L214.5 16.6 L218.8 18.6 L221.6 22.0 L222.7 27.0 L239.8 26.5 L239.3 22.3 L237.9 18.6 L232.5 12.7 L185.8 14.1 Z",
-              "fill": "#1ED67F"
-            },
-            {
-              "d": "M41.0 45.5 L59.0 44.9 L45.1 32.3 L15.6 33.2 L12.3 46.3 L28.5 45.8 L31.0 36.0 Z M76.0 44.4 L92.3 43.9 L95.6 30.8 L79.4 31.3 Z M135.6 42.6 L163.1 41.8 L166.4 28.7 L151.0 29.2 L148.0 41.2 L142.9 29.4 L130.1 29.8 Z M106.6 43.5 L122.0 43.0 L125.3 29.9 L109.9 30.4 Z M174.3 29.2 L173.1 35.8 L173.4 41.5 L190.7 41.0 L190.0 34.9 L191.6 28.0 L174.6 28.5 Z M236.6 39.1 L239.0 33.0 L239.8 26.5 L222.7 27.0 L221.8 34.0 L218.8 40.1 Z",
-              "fill": "#0A8A5C"
-            },
-            {
-              "d": "M52.1 56.0 L71.1 56.0 L59.0 44.9 L41.0 45.5 Z M9.8 56.0 L25.9 56.0 L28.5 45.8 L12.3 46.3 Z M73.1 56.0 L89.2 56.0 L92.3 43.9 L76.0 44.4 Z M141.4 56.0 L159.5 56.0 L163.1 41.8 L135.6 42.6 Z M103.4 56.0 L118.7 56.0 L122.0 43.0 L106.6 43.5 Z M173.5 41.8 L176.4 47.7 L183.2 53.2 L192.8 56.3 L203.8 56.8 L215.2 55.2 L223.6 51.9 L230.7 46.8 L236.4 39.6 L218.8 40.1 L216.1 43.2 L212.3 45.8 L207.8 47.5 L203.3 48.0 L198.9 47.7 L195.1 46.3 L192.3 43.8 L190.7 41.0 Z",
-              "fill": "#065F43"
-            },
-            {
-              "d": "M18 1 L21.0 6 L18 11 L15.0 6 Z M52 -0.6000000000000001 L54.2 3 L52 6.6 L49.8 3 Z M96 -0.5999999999999996 L98.8 4 L96 8.6 L93.2 4 Z M140 -1.4 L142.0 2 L140 5.4 L138.0 2 Z M182 -0.20000000000000018 L185.1 5 L182 10.2 L178.9 5 Z M222 -1 L224.4 3 L222 7 L219.6 3 Z M242 11.6 L244.6 16 L242 20.4 L239.4 16 Z M6 20.4 L8.2 24 L6 27.6 L3.8 24 Z M240 36.6 L242.0 40 L240 43.4 L238.0 40 Z M66 66.6 L68.0 70 L66 73.4 L64.0 70 Z M150 68 L152.4 72 L150 76 L147.6 72 Z M205 65 L206.8 68 L205 71 L203.2 68 Z M28 61 L29.8 64 L28 67 L26.2 64 Z M118 -1.7999999999999998 L119.7 1 L118 3.8 L116.3 1 Z",
-              "fill": "#7DFFC4"
+              "d": "M5 2 L9 10 L13 4 L11 14 L18 8 L14 17 L22 13 L16 20 L25 18 L17 24 L2 46 L0 44 L7 22 L1 18 L10 17 L3 12 L12 13 L7 5 Z M58 2 L62 9 L66 3 L64 12 L71 6 L67 15 L75 11 L69 17 L78 16 L70 21 L55 8 L58 2 Z M89 2 L93 9 L97 3 L95 12 L102 6 L98 14 L92 8 L86 8 L89 2 Z M111 2 L115 9 L119 3 L117 12 L124 6 L120 14 L114 8 L108 8 L111 2 Z M172 0 L176 7 L180 1 L178 10 L185 4 L181 12 L189 9 L182 15 L191 14 L182 19 L176 16 L170 19 L160 10 L169 11 L166 3 L173 9 Z",
+              "fill": "accent"
             }
           ]
         },
         "mark": {
-          "size": [
-            60,
-            60
-          ],
+          "size": [28, 28],
           "paths": [
             {
-              "d": "M30 2 A28 28 0 1 0 30 58 A28 28 0 1 0 30 2 Z M30 9 A21 21 0 1 1 30 51 A21 21 0 1 1 30 9 Z",
-              "fill": "#C0C8C4"
+              "d": "M2 2 L2 26 L26 26 L26 2 Z",
+              "fill": "#0A150A"
             },
             {
-              "d": "M20 44 L26 16 H33 L29 27 L40 16 H47 L34 30 L46 44 H38 L29 34 L27 44 Z",
-              "fill": "#0A7A55"
+              "d": "M4 4 L4 24 L24 24 L24 4 Z",
+              "fill": "#122012"
+            },
+            {
+              "d": "M6 6 L6 22 L22 22 L22 6 Z M8 8 L20 8 L20 20 L8 20 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M11 11 L17 14 L11 17 Z",
+              "fill": "accent"
             }
           ]
         }
+      },
+      "pluginColors": "override",
+      "adjustable": {
+        "colors.accent":          { "swatches": ["#00C853", "#00E676", "#69F0AE", "#1B5E20", "#76FF03"] },
+        "colors.background":      { "swatches": ["#050C05", "#030803", "#000000", "#040A08"] },
+        "shape.cardRadius":       { "min": 0, "max": 12 },
+        "shape.buttonRadius":     { "min": 0, "max": 16 },
+        "typography.scale":       { "min": 0.9, "max": 1.2 },
+        "elevation.heroScrim":    { "min": 0.4, "max": 0.95 },
+        "player.seekBarScale":    { "min": 0.9, "max": 2.0 },
+        "motion.crossfadeMs":     { "min": 0, "max": 500 },
+        "background":             true
+      }
+    },
+    {
+      "id": "doom-latveria",
+      "name": { "es": "DOOM — Latveria", "en": "DOOM — Latveria" },
+      "experience": "full",
+      "colors": {
+        "accent":            "#C8A400",
+        "onAccent":          "#0A0800",
+        "background":        "#0C0A04",
+        "surface":           "#181208",
+        "surfaceHigh":       "#221A0A",
+        "railPanel":         "#100D05",
+        "textPrimary":       "#F0E8C8",
+        "textSecondary":     "#A08840",
+        "focus":             "#C8A400",
+        "onFocus":           "#0A0800",
+        "outline":           "#3A2E08",
+        "border":            "#5A4410",
+        "placeholderTop":    "#1E1808",
+        "placeholderBottom": "#0C0A04",
+        "success":           "#00C853",
+        "warning":           "#FFD600",
+        "error":             "#FF1744",
+        "favorite":          "#C8A400",
+        "scrim":             "#0C0A04"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": ["#0C0A04", "#120E06", "#080604"],
+        "angle": 155
+      },
+      "shape": {
+        "cardRadius":    6,
+        "channelRadius": 6,
+        "buttonRadius":  4,
+        "chipRadius":    4,
+        "dialogRadius":  6,
+        "inputRadius":   4,
+        "dialogBorder":  2,
+        "menuBorder":    1,
+        "headerBorder":  1,
+        "cardBorder":    1,
+        "panelBorder":   2
+      },
+      "typography": {
+        "scale":      1.0,
+        "titleScale": 1.1,
+        "bodyScale":  1.0
+      },
+      "elevation": {
+        "cardShadow":   0.75,
+        "dialogShadow": 0.9,
+        "heroScrim":    0.65
+      },
+      "motion": {
+        "focusZoom":   1.03,
+        "crossfadeMs": 350,
+        "heroDrift":   "on"
+      },
+      "player": {
+        "buttonScale":     1.0,
+        "playButtonScale": 1.1,
+        "seekBarScale":    1.1,
+        "labelScale":      1.0,
+        "buttonShape":     "rounded"
+      },
+      "tv": {
+        "shape": {
+          "cardRadius":    4,
+          "buttonRadius":  4,
+          "dialogRadius":  4
+        },
+        "motion": {
+          "focusZoom": 1.04
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [220, 50],
+          "paths": [
+            {
+              "d": "M30 4 C20 4 12 9 9 16 L2 46 L13 46 L16 36 L34 36 L34 46 L45 46 L45 16 C45 9 40 4 30 4 Z M16 28 L21 14 L30 14 L34 14 L34 28 Z",
+              "fill": "#6E5E3A"
+            },
+            {
+              "d": "M55 8 L71 8 L62 27 L78 27 L60 46 L44 46 L55 27 L39 27 Z M86 8 L98 8 L98 46 L86 46 Z M108 8 L120 8 L140 32 L140 8 L152 8 L152 46 L140 46 L120 22 L120 46 L108 46 Z M176 6 C192 6 204 16 204 27 C204 38 192 48 176 48 C160 48 148 38 148 27 C148 16 160 6 176 6 Z M176 16 C166 16 159 21 159 27 C159 33 166 38 176 38 C186 38 193 33 193 27 C193 21 186 16 176 16 Z",
+              "fill": "#6E5E3A"
+            },
+            {
+              "d": "M5 2 L9 10 L13 4 L11 14 L18 8 L14 17 L22 13 L16 20 L25 18 L17 24 L2 46 L0 44 L7 22 L1 18 L10 17 L3 12 L12 13 L7 5 Z M58 2 L62 9 L66 3 L64 12 L71 6 L67 15 L75 11 L69 17 L78 16 L70 21 L55 8 L58 2 Z M89 2 L93 9 L97 3 L95 12 L102 6 L98 14 L92 8 L86 8 L89 2 Z M111 2 L115 9 L119 3 L117 12 L124 6 L120 14 L114 8 L108 8 L111 2 Z M172 0 L176 7 L180 1 L178 10 L185 4 L181 12 L189 9 L182 15 L191 14 L182 19 L176 16 L170 19 L160 10 L169 11 L166 3 L173 9 Z",
+              "fill": "accent"
+            }
+          ]
+        },
+        "mark": {
+          "size": [28, 28],
+          "paths": [
+            {
+              "d": "M14 1 L27 8 L27 20 L14 27 L1 20 L1 8 Z",
+              "fill": "#181208"
+            },
+            {
+              "d": "M14 3 L25 9 L25 19 L14 25 L3 19 L3 9 Z M14 5 L5 10 L5 18 L14 23 L23 18 L23 10 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M14 10 L18 14 L14 18 L10 14 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "pluginColors": "override",
+      "adjustable": {
+        "colors.accent":       { "swatches": ["#C8A400", "#FFD600", "#E8C040", "#A07800", "#D4B848"] },
+        "colors.background":   { "swatches": ["#0C0A04", "#080604", "#050400", "#100C06"] },
+        "shape.cardRadius":    { "min": 0, "max": 12 },
+        "shape.buttonRadius":  { "min": 0, "max": 12 },
+        "shape.dialogBorder":  { "min": 0, "max": 4 },
+        "typography.scale":    { "min": 0.9, "max": 1.2 },
+        "elevation.heroScrim": { "min": 0.4, "max": 0.9 },
+        "motion.crossfadeMs":  { "min": 0, "max": 600 },
+        "background":          true
+      }
+    },
+    {
+      "id": "doom-supreme",
+      "name": { "es": "DOOM — Supremo", "en": "DOOM — Supreme" },
+      "experience": "full",
+      "colors": {
+        "accent":            "#00FF6A",
+        "onAccent":          "#000000",
+        "background":        "#000000",
+        "surface":           "#050F05",
+        "surfaceHigh":       "#0A1A0A",
+        "railPanel":         "#020802",
+        "textPrimary":       "#CCFFCC",
+        "textSecondary":     "#44AA44",
+        "focus":             "#00FF6A",
+        "onFocus":           "#000000",
+        "outline":           "#103010",
+        "border":            "#005500",
+        "placeholderTop":    "#081808",
+        "placeholderBottom": "#000000",
+        "success":           "#00FF6A",
+        "warning":           "#FFFF00",
+        "error":             "#FF0000",
+        "favorite":          "#00FF6A",
+        "scrim":             "#000000"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": ["#000000", "#020D02", "#000000"],
+        "angle": 180
+      },
+      "shape": {
+        "cardRadius":    0,
+        "channelRadius": 0,
+        "buttonRadius":  2,
+        "chipRadius":    2,
+        "dialogRadius":  2,
+        "inputRadius":   0,
+        "dialogBorder":  1,
+        "menuBorder":    1,
+        "headerBorder":  1,
+        "cardBorder":    1,
+        "panelBorder":   1
+      },
+      "typography": {
+        "scale":      1.05,
+        "titleScale": 1.1,
+        "bodyScale":  1.0
+      },
+      "elevation": {
+        "cardShadow":   0.95,
+        "dialogShadow": 1.0,
+        "heroScrim":    0.75
+      },
+      "motion": {
+        "focusZoom":   1.06,
+        "crossfadeMs": 150,
+        "heroDrift":   "off"
+      },
+      "player": {
+        "buttonScale":     1.0,
+        "playButtonScale": 1.2,
+        "seekBarScale":    1.4,
+        "labelScale":      1.0,
+        "buttonShape":     "square"
+      },
+      "tv": {
+        "shape": {
+          "cardRadius":    0,
+          "buttonRadius":  2,
+          "dialogRadius":  2
+        },
+        "motion": {
+          "focusZoom": 1.07
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [220, 50],
+          "paths": [
+            {
+              "d": "M30 4 C20 4 12 9 9 16 L2 46 L13 46 L16 36 L34 36 L34 46 L45 46 L45 16 C45 9 40 4 30 4 Z M16 28 L21 14 L30 14 L34 14 L34 28 Z",
+              "fill": "#0A2A0A"
+            },
+            {
+              "d": "M55 8 L71 8 L62 27 L78 27 L60 46 L44 46 L55 27 L39 27 Z M86 8 L98 8 L98 46 L86 46 Z M108 8 L120 8 L140 32 L140 8 L152 8 L152 46 L140 46 L120 22 L120 46 L108 46 Z M176 6 C192 6 204 16 204 27 C204 38 192 48 176 48 C160 48 148 38 148 27 C148 16 160 6 176 6 Z M176 16 C166 16 159 21 159 27 C159 33 166 38 176 38 C186 38 193 33 193 27 C193 21 186 16 176 16 Z",
+              "fill": "#0A2A0A"
+            },
+            {
+              "d": "M5 2 L9 10 L13 4 L11 14 L18 8 L14 17 L22 13 L16 20 L25 18 L17 24 L2 46 L0 44 L7 22 L1 18 L10 17 L3 12 L12 13 L7 5 Z M58 2 L62 9 L66 3 L64 12 L71 6 L67 15 L75 11 L69 17 L78 16 L70 21 L55 8 L58 2 Z M89 2 L93 9 L97 3 L95 12 L102 6 L98 14 L92 8 L86 8 L89 2 Z M111 2 L115 9 L119 3 L117 12 L124 6 L120 14 L114 8 L108 8 L111 2 Z M172 0 L176 7 L180 1 L178 10 L185 4 L181 12 L189 9 L182 15 L191 14 L182 19 L176 16 L170 19 L160 10 L169 11 L166 3 L173 9 Z",
+              "fill": "accent"
+            }
+          ]
+        },
+        "mark": {
+          "size": [28, 28],
+          "paths": [
+            {
+              "d": "M2 2 L26 2 L26 26 L2 26 Z M4 4 L4 24 L24 24 L24 4 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8 L20 8 L20 20 L8 20 Z M10 10 L10 18 L18 18 L18 10 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M12 12 L14 10 L16 12 L16 16 L14 18 L12 16 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "pluginColors": "override",
+      "adjustable": {
+        "colors.accent":          { "swatches": ["#00FF6A", "#00C853", "#69F0AE", "#00E676", "#B9F6CA"] },
+        "colors.background":      { "swatches": ["#000000", "#010501", "#020D02"] },
+        "shape.cardRadius":       { "min": 0, "max": 8 },
+        "shape.buttonRadius":     { "min": 0, "max": 8 },
+        "typography.scale":       { "min": 0.9, "max": 1.2 },
+        "elevation.heroScrim":    { "min": 0.5, "max": 1.0 },
+        "player.playButtonScale": { "min": 0.9, "max": 1.6 },
+        "player.seekBarScale":    { "min": 1.0, "max": 2.0 },
+        "motion.crossfadeMs":     { "min": 0, "max": 400 },
+        "background":             true
       }
     }
   ]
