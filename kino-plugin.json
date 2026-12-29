@@ -1,7 +1,7 @@
 {
   "id": "theme-doom",
   "name": "Doom",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "icon": "icon.png",
   "apiVersion": 26,
   "entry": "plugin.js",
