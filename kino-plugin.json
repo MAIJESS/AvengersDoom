@@ -1,107 +1,276 @@
 {
-  "id": "avengers-doomsday-theme",
-  "name": "Avengers: Doomsday",
-  "version": "2.7.0",
-  "apiVersion": 18,
+  "id": "theme-doom",
+  "name": "Doom",
+  "version": "1.0.0",
+  "apiVersion": 26,
   "entry": "plugin.js",
-  "description": "Tema para Kino inspirado en Avengers: Doomsday, con logo KINO verde esmeralda oscuro.",
+  "description": "Tema oscuro verde esmeralda y metal con logo cinematográfico verde metálico",
   "hosts": [],
   "categories": [
     "themes"
   ],
-  "icon": "icon.png",
   "appThemes": [
     {
-      "id": "avengers-doomsday",
+      "id": "doom",
       "name": {
-        "es": "Doomsday",
-        "en": "Doomsday"
+        "es": "Doom",
+        "en": "Doom"
       },
+      "experience": "full",
+      "pluginColors": "override",
       "colors": {
-        "accent": "#19E68C",
-        "onAccent": "#02120B",
-        "background": "#04120C",
-        "surface": "#0A1F16",
-        "surfaceHigh": "#123325",
-        "textPrimary": "#E8F2EC",
-        "textSecondary": "#A9C4B4",
-        "focus": "#19E68C",
-        "onFocus": "#02120B",
-        "outline": "#1E4D38",
-        "railPanel": "#061A11",
-        "border": "#0A7A55"
+        "accent": "#22E584",
+        "onAccent": "#02140B",
+        "background": "#02120B",
+        "surface": "#06251A",
+        "surfaceHigh": "#0B3A29",
+        "textPrimary": "#F2FFF7",
+        "textSecondary": "#A9D8C0",
+        "focus": "#5CFFB1",
+        "onFocus": "#02140B",
+        "outline": "#1E7A55",
+        "border": "#2BFF96",
+        "railPanel": "#031A11",
+        "placeholderTop": "#0B3A29",
+        "placeholderBottom": "#02120B",
+        "success": "#22E584",
+        "warning": "#FFC857",
+        "error": "#FF5C6C",
+        "favorite": "#5CFFB1",
+        "scrim": "#000000"
       },
       "background": {
         "type": "gradient",
         "colors": [
-          "#020A06",
-          "#06231A"
+          "#02120B",
+          "#063B2A",
+          "#021A12",
+          "#000A06"
         ],
-        "angle": 180
+        "angle": 135
       },
       "shape": {
-        "cardRadius": 14,
-        "channelRadius": 14,
+        "cardRadius": 12,
+        "channelRadius": 12,
         "buttonRadius": 24,
         "chipRadius": 20,
-        "dialogRadius": 20,
+        "dialogRadius": 18,
         "inputRadius": 12,
+        "heroRadius": 18,
+        "railItemRadius": 14,
         "cardBorder": 1,
-        "headerBorder": 1
+        "panelBorder": 1,
+        "headerBorder": 1,
+        "menuBorder": 1,
+        "dialogBorder": 1
+      },
+      "typography": {
+        "scale": 1.05,
+        "titleScale": 1.12,
+        "bodyScale": 1.0
+      },
+      "elevation": {
+        "cardShadow": 0.7,
+        "dialogShadow": 0.8,
+        "heroScrim": 0.75
+      },
+      "motion": {
+        "focusZoom": 1.06,
+        "crossfadeMs": 350,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.1,
+        "playButtonScale": 1.2,
+        "seekBarScale": 1.3,
+        "labelScale": 1.05,
+        "buttonShape": "rounded"
+      },
+      "style": {
+        "gloss": 0.85
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#6CFFB8",
+              "#12C96F"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#B9FFD9"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 16,
+            "alpha": 0.55
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "solid",
+            "color": "#06251A"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#2BFF96"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#0E5C3D",
+              "#063B2A"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#5CFFB1"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 14,
+            "alpha": 0.6
+          }
+        },
+        "rail": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#042016",
+              "#02120B"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#1E7A55"
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2,
+            "color": "#5CFFB1"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 18,
+            "alpha": 0.65
+          }
+        },
+        "card": {
+          "stroke": {
+            "width": 1,
+            "color": "#145C40"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 8,
+            "alpha": 0.18
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#5CFFB1"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 14,
+            "alpha": 0.55
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1.5,
+            "color": "#2BFF96"
+          },
+          "glow": {
+            "color": "#22E584",
+            "radius": 20,
+            "alpha": 0.45
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#5CFFB1",
+              "#12C96F"
+            ],
+            "angle": 90
+          }
+        }
       },
       "logo": {
         "wordmark": {
           "size": [
-            310,
-            80
+            260,
+            84
           ],
           "paths": [
             {
-              "d": "M36 4 Q2 16 4 40 Q6 62 34 68 Q16 54 15 38 Q15 18 36 4 Z",
-              "fill": "#7E9688"
+              "d": "M8 6 L34 6 L34 30 L62 6 L88 6 L52 38 L90 70 L62 70 L34 44 L34 70 L8 70 Z M98 6 L120 6 L120 70 L98 70 Z M130 6 L152 6 L180 44 L180 6 L202 6 L202 70 L180 70 L152 32 L152 70 L130 70 Z M220 6 L248 6 L258 18 L258 58 L248 70 L220 70 L210 58 L210 18 Z M224 22 L224 54 L244 54 L244 22 Z",
+              "fill": "#C9E8D8"
             },
             {
-              "d": "M70 63 H298 L292 67 H76 Z",
-              "fill": "#19E68C"
+              "d": "M8 48 L34 48 L34 70 L8 70 Z M98 48 L120 48 L120 70 L98 70 Z M130 48 L152 48 L152 70 L130 70 Z M180 48 L202 48 L202 70 L180 70 Z M210 48 L258 48 L258 58 L248 70 L220 70 L210 58 Z",
+              "fill": "accent"
             },
             {
-              "d": "M267.3 5.5 L256.2 8.2 L246.8 13.2 L239.7 20.5 L235.6 28.6 L234.2 39.3 L236.2 46.4 L241.2 52.3 L250.3 57.0 L257.6 58.6 L267.1 58.8 L276.1 57.7 L284.1 55.3 L290.0 52.3 L296.0 47.5 L300.5 41.8 L303.5 35.4 L304.8 28.5 L304.4 21.8 L302.0 16.4 L297.8 11.8 L292.0 8.3 L285.2 6.1 L277.3 5.1 Z M283.9 28.3 L280.9 38.2 L274.1 44.3 L268.6 45.8 L262.4 45.7 L258.7 44.2 L256.0 41.1 L255.1 35.0 L256.4 29.1 L259.4 24.2 L264.9 19.9 L271.6 18.1 L279.2 19.3 L282.7 22.3 Z M224.2 58.0 L237.4 6.0 L218.0 6.0 L210.6 35.0 L198.1 6.0 L177.2 6.0 L163.9 58.0 L183.4 58.0 L190.7 29.0 L203.3 58.0 Z M133.6 58.0 L153.9 58.0 L167.2 6.0 L123.0 6.0 L100.1 20.8 L103.9 6.0 L83.6 6.0 L70.4 58.0 L90.7 58.0 L95.3 39.8 L114.5 58.0 Z M134.7 53.8 L110.4 31.6 L146.2 8.3 Z M-1.5 58.0 L20.0 58.0 L26.2 49.3 L48.6 49.3 L50.5 58.0 L69.9 58.0 L57.9 6.0 L36.9 6.0 Z M45.7 36.5 L35.3 36.5 L43.4 25.0 Z",
-              "fill": "#0E1A13"
+              "d": "M14 12 L28 12 L28 18 L14 18 Z M104 12 L114 12 L114 18 L104 18 Z M136 12 L146 12 L146 18 L136 18 Z M186 12 L196 12 L196 18 L186 18 Z",
+              "fill": "#FFFFFF"
             },
             {
-              "d": "M56.3 8.0 L37.9 8.0 L28.3 21.1 L44.0 20.7 L44.4 20.1 L44.5 20.7 L59.1 20.3 Z M143.1 8.0 L123.6 8.0 L106.3 19.2 L126.6 18.7 Z M101.3 8.0 L85.2 8.0 L82.2 19.8 L98.4 19.4 Z M164.6 8.0 L148.4 8.0 L145.8 18.2 L162.1 17.8 Z M234.8 8.0 L219.6 8.0 L217.4 16.5 L232.7 16.1 Z M196.8 8.0 L178.8 8.0 L176.4 17.5 L200.6 16.9 Z M266.1 7.7 L255.7 10.5 L246.8 15.8 L297.8 14.5 L292.6 10.9 L284.8 8.0 L275.2 7.1 Z",
-              "fill": "#DDE8DE"
-            },
-            {
-              "d": "M59.1 20.3 L44.5 20.7 L47.3 34.6 L62.4 34.2 Z M17.7 35.3 L33.9 34.9 L44.0 20.7 L28.3 21.1 Z M107.1 31.3 L126.6 18.7 L106.3 19.2 L96.9 25.3 L98.4 19.4 L82.2 19.8 L78.6 33.9 L109.1 33.1 Z M162.1 17.8 L145.8 18.2 L142.2 32.3 L158.5 31.9 Z M232.7 16.1 L217.4 16.5 L213.8 30.6 L229.2 30.2 Z M200.6 16.9 L176.4 17.5 L172.8 31.6 L188.1 31.2 L190.2 22.8 L193.8 31.1 L206.6 30.7 Z M246.1 16.4 L240.8 22.4 L237.2 30.0 L254.1 29.6 L257.1 23.9 L261.8 19.4 L266.4 17.1 L272.9 16.1 L278.5 16.9 L283.1 19.6 L285.3 23.4 L285.9 28.8 L302.8 28.4 L302.1 21.0 L297.8 14.5 L246.8 15.8 Z",
-              "fill": "#9DB4A6"
-            },
-            {
-              "d": "M25.2 47.3 L50.3 47.5 L65.4 47.2 L62.4 34.2 L47.3 34.6 L48.1 38.5 L31.4 38.5 L33.9 34.9 L17.7 35.3 L8.0 48.6 L24.6 48.2 Z M109.1 33.1 L78.6 33.9 L75.3 46.9 L91.5 46.5 L94.2 36.0 L105.0 46.2 L123.0 45.8 Z M158.5 31.9 L142.2 32.3 L138.9 45.4 L155.1 45.0 Z M229.2 30.2 L213.8 30.6 L211.1 41.2 L206.6 30.7 L193.8 31.1 L199.4 43.9 L225.8 43.3 Z M169.4 44.7 L184.8 44.3 L188.1 31.2 L172.8 31.6 Z M237.2 30.1 L236.1 36.7 L236.9 43.0 L254.6 42.6 L253.1 37.2 L254.1 29.6 Z M298.8 40.8 L301.6 34.8 L302.8 28.4 L285.9 28.8 L284.0 36.4 L280.6 42.0 L298.3 41.5 Z",
-              "fill": "#64826F"
-            },
-            {
-              "d": "M19.0 56.0 L24.6 48.2 L8.0 48.6 L2.5 56.0 Z M52.1 56.0 L67.4 56.0 L65.4 47.2 L50.3 47.5 Z M123.0 45.8 L105.0 46.2 L115.3 56.0 L134.2 56.0 Z M73.0 56.0 L89.1 56.0 L91.5 46.5 L75.3 46.9 Z M152.3 56.0 L155.1 45.0 L138.9 45.4 L136.2 56.0 Z M225.8 43.3 L199.4 43.9 L204.6 56.0 L222.6 56.0 Z M166.5 56.0 L181.8 56.0 L184.8 44.3 L169.4 44.7 Z M236.9 43.1 L240.4 48.7 L247.8 53.9 L256.0 56.3 L265.4 56.9 L275.7 55.8 L284.5 53.0 L292.0 48.4 L298.3 41.5 L280.6 42.0 L274.3 46.4 L266.5 48.0 L258.9 46.6 L254.6 42.6 Z",
-              "fill": "#355243"
+              "d": "M8 78 L258 78 L250 83 L16 83 Z",
+              "fill": "accent"
             }
           ]
         },
         "mark": {
           "size": [
-            60,
-            60
+            84,
+            84
           ],
           "paths": [
             {
-              "d": "M30 2 A28 28 0 1 0 30 58 A28 28 0 1 0 30 2 Z M30 9 A21 21 0 1 1 30 51 A21 21 0 1 1 30 9 Z",
-              "fill": "#C0C8C4"
+              "d": "M10 8 L34 8 L34 34 L62 8 L80 8 L46 42 L82 76 L56 76 L34 50 L34 76 L10 76 Z",
+              "fill": "#C9E8D8"
             },
             {
-              "d": "M20 44 L26 16 H33 L29 27 L40 16 H47 L34 30 L46 44 H38 L29 34 L27 44 Z",
-              "fill": "#0A7A55"
+              "d": "M10 54 L34 54 L34 76 L10 76 Z M46 58 L82 76 L56 76 Z",
+              "fill": "accent"
             }
           ]
         }
+      },
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#22E584",
+            "#00E5C7",
+            "#8CFF5C",
+            "#C9E8D8"
+          ]
+        },
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 24
+        },
+        "typography.scale": {
+          "min": 0.95,
+          "max": 1.25
+        },
+        "background": true
       }
     }
   ]
